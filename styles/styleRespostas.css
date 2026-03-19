@@ -1,0 +1,21 @@
+@import url('style.css');
+
+details{
+    background-color: #ccd595;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+summary{
+    color: #331f19;
+    cursor: pointer;
+}
+
+ol{
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+li{
+    padding: 5px;
+}
